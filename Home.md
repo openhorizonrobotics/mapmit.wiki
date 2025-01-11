@@ -31,6 +31,18 @@ As of 2024, our team comprises Uttam S. Somvanshi (Team Lead & Software Head), S
 > 6. Realign Priorities: Update the team on any changes to project timelines or focus areas 
 
 
+## Yearly planning: 
+<Sample>
 
 
+## Monthly Milestone Planning: 
+<Sample>
+
+
+## Quarterly Review: 
+<Sample>
+
+
+## Long Term Vision:
+<Sample>
 
