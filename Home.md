@@ -10,7 +10,7 @@ The platform represents a synthesis of Geographic Information Systems (GIS) tech
 
 ## Meet our team:
 
-As of 2024, our team comprises Uttam S. Somvanshi (Team Lead & Software Head), Siddharth Warriar (Software Developer), Adriteyo Das (Software Developer), Arvind Kaushik (Hardware Head), Sarthak Dravid (Hardware Developer), Tushar Bhat (Hardware Developer), and Neehal A. Sharrma (Core Advisor). We also receive significant support from the Open Horizon Community. The project is open to contributions from individuals passionate about software, hardware, and innovative campus solutions.
+As of 2024, our team comprises Uttam S. Somvanshi (Team Lead & Software Head), Siddharth Warriar (GIS/Web Developer), Adriteyo Das (Web Developer), Arvind Kaushik (Hardware advisor), Sarthak Dravid (Photogrammetry Developer), Tushar Bhat (Drone Engineer), and Neehal A. Sharrma (Core Advisor). We also receive significant support from the Open Horizon Community. The project is open to contributions from individuals passionate about software, hardware, and innovative campus solutions.
 
 > https://github.com/neehalsharrma
 
