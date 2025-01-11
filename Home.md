@@ -1,12 +1,12 @@
-Welcome to the MapMit official Page!
+Welcome to the official MapMIT page!!
 
-An integrated campus mapping and event management platform for MIT Manipal, combining interactive digital maps with real-time event visualization and automated drone mapping.
+MapMIT is an integrated campus mapping and event management platform developed for MIT Manipal, delivering comprehensive spatial awareness through interactive digital mapping, event visualization, and autonomous drone-based mapping capabilities. Initially conceived to address campus navigation challenges, the project has evolved into a sophisticated open-source solution that effectively integrates physical campus infrastructure with digital accessibility, enhancing the navigation experience for students, faculty, and visitors alike.
 
 ## Integrated Campus Mapping and Event Management Platform
 
 ## Overview: 
 
-This project is an innovative platform designed to enhance campus navigation and event management at MIT Manipal. By integrating interactive digital maps with real-time event visualization and leveraging automated drone mapping, the platform aims to provide a comprehensive solution for students, faculty, and visitors.
+The platform represents a synthesis of Geographic Information Systems (GIS) technology and contemporary web development frameworks, establishing a robust campus management infrastructure. MapMIT's architecture encompasses three fundamental components: interactive digital cartography, event management integration, and automated aerial mapping systems. The implementation leverages industry-standard GIS software in conjunction with specialized web mapping libraries and proprietary drone hardware configurations.
 
 ## Meet our team:
 
