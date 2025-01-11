@@ -1,4 +1,4 @@
 <Placeholder>
-**_**_# Welcome to the MapMit official Page!_**_**
+Welcome to the MapMit official Page!
 
-__An integrated campus mapping and event management platform for MIT Manipal, combining interactive digital maps with real-time event visualization and automated drone mapping.__
+An integrated campus mapping and event management platform for MIT Manipal, combining interactive digital maps with real-time event visualization and automated drone mapping.
