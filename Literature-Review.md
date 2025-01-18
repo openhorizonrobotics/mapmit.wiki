@@ -1,3 +1,5 @@
+**Photogrammetry:**
+
 * Sharma et al. explored the use of UAV-assisted photogrammetry for urban modeling in Indian cities, the study emphasized the development of 3d geometries using open-source platforms to address the lack of digitized urban data in developing cities, using a UAV to capture high-resolution images and using them to create a semantic 3d models. 
 
    Cited Work: Sharma, K., Rawal, R.m Fennell, P., Mathur, A.,& Ruyssevelt, P. (2020) - developing a 3D geometry for urban energy modeling of Indian cities
