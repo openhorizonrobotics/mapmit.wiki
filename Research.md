@@ -21,11 +21,11 @@ Private offices
   - High resolution camera
   - GPS data
   - custom 3d reconstruction model
--Indoor navigation system
+- Indoor navigation system
   -custom 2d map and navigation model
--IOT integration
+- IOT integration
   -sensors integrated with navigation system
--VR/AR
+- VR/AR
 
 ## Claims
 
