@@ -22,9 +22,9 @@ Private offices
   - GPS data
   - custom 3d reconstruction model
 - Indoor navigation system
-  -custom 2d map and navigation model
+  - Custom 2d map and navigation model
 - IOT integration
-  -sensors integrated with navigation system
+  - sensors integrated with navigation system
 - VR/AR
 
 ## Claims
