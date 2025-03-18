@@ -6,12 +6,12 @@ Integrate disparate mapping products into an single-end-to-end product
 
 ## Context / Specific Field
 
-College campuses
-Hospitals
-Real estate companies
-Malls
-Large urban areas
-Private offices
+- College campuses
+- Hospitals
+- Real estate companies
+- Malls
+- Large urban areas
+- Private offices
 
 ## Concept / Product and Components
 
